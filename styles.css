@@ -1,6 +1,6 @@
 @import url('https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700;800&family=DM+Sans:wght@400;500;600;700&display=swap');
 
-:root{--ink:#182126;--ink-soft:#2c3539;--paper:#f4f1e9;--white:#fffdf8;--muted:#6e7472;--line:#d6d4cb;--accent:#ed2124;--accent-strong:#d11e21;--accent-light:#ff7a7c;--accent-dark:#c81c1f}
+:root{--ink:#182126;--ink-soft:#2c3539;--paper:#f4f1e9;--white:#fffdf8;--muted:#666b69;--line:#d6d4cb;--accent:#ed2124;--accent-strong:#d11e21;--accent-light:#ff7a7c;--accent-dark:#c81c1f}
 *,*::before,*::after{box-sizing:border-box}
 html{scroll-behavior:smooth}
 body{margin:0;background:var(--paper);color:var(--ink);font-family:'DM Sans',Arial,sans-serif;line-height:1.6}
